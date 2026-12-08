@@ -6,7 +6,7 @@ Seorang pelari melintas. Tidak ada chip di sepatunya, tidak ada karpet sensor di
 
 Itulah ROUTIMES VISION ID: aplikasi desktop yang mengenali pelari lewat kamera, dari nomor khusus yang ia kenakan.
 
-![Contoh nomor pelari ROUTIMES VISION ID](docs/images/contoh-bib.png)
+<img src="docs/images/contoh-bib.png" alt="Contoh nomor pelari ROUTIMES VISION ID" width="480">
 
 ## Kenapa alat ini ada
 
@@ -26,14 +26,13 @@ Karena intinya mengenali pelari, bukan sekadar menekan tombol jam, satu kamera m
 - **Menandai foto lomba secara luring**: sesudah lomba, tumpukan foto dari fotografer bisa dipindai dan setiap foto terhubung ke pelarinya dari nomor yang terbaca.
 - **Mengelola pelari dan titik gerbang** dalam satu tempat, termasuk memasukkan daftar pelari dari berkas tabel dan mengunduh hasil sebagai berkas tabel.
 
+> **Tangkapan layar menyusul.** Tiga jendela utama aplikasi akan tampil di sini begitu tangkapan layarnya tersedia: ruang kendali saat lomba berjalan, tampilan siaran yang dilihat penonton, dan jendela penandaan foto sesudah lomba.
+
+<!-- Slot screenshot, aktifkan sesudah berkasnya ditaruh di docs/images/:
 ![Ruang kendali utama](docs/images/screenshot-utama.png)
-*Slot screenshot: jendela ruang kendali saat lomba berjalan.*
-
 ![Keluaran siaran](docs/images/screenshot-siaran.png)
-*Slot screenshot: tampilan siaran yang dilihat penonton saat pelari melintas.*
-
 ![Penandaan foto](docs/images/screenshot-foto.png)
-*Slot screenshot: jendela penandaan foto sesudah lomba.*
+-->
 
 ## Cara kerjanya
 
