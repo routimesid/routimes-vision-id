@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "routimes-vision-id"
+version = "0.1.0"
+description = "Desktop race timing studio with vision-based runner recognition, broadcast AR overlay, and offline photo tagging (PySide6 + SQLite)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.8",
+    "numpy>=2.0",
+    "opencv-python>=4.10",
+    "mediapipe>=0.10",
+    "pillow>=10.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+timing-studio = "timing_studio.app:main"
+timing-studio-cli = "timing_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

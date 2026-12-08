@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/timing_studio.db
+data/timing_studio.db-shm
+data/timing_studio.db-wal
+data/captures/
+data/recordings/
+data/photo_cache/
+*.log
