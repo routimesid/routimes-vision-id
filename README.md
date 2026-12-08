@@ -85,4 +85,4 @@ MIT. Lihat berkas [LICENSE](LICENSE).
 
 ---
 
-ROUTIMES VISION ID adalah bagian dari ROUTIMES. Diberikan gratis dan terbuka, karena alat yang dipakai banyak lomba akan kembali sebagai pengalaman yang membuat lomba berikutnya lebih baik.
+ROUTIMES VISION ID adalah bagian dari ROUTIMES. Dibagikan gratis dan terbuka, karena alat yang dipakai banyak lomba akan kembali sebagai pengalaman yang membuat lomba berikutnya lebih baik.
