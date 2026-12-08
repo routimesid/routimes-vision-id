@@ -75,6 +75,10 @@ Basis data dibuat otomatis pada jalan pertama. Kamus dibaca dari `data/dict_6x6.
 - `src/timing_studio/services/`: penilai gerbang waktu, perekam, penanda foto, dan pengunggah hasil.
 - `src/timing_studio/ui/`: antarmuka desktop PySide6.
 
+## In English
+
+ROUTIMES VISION ID is open-source race timing software that recognizes runners with a camera instead of electronic chips. Each runner wears a printed bib with a unique 6x6 marker pattern. When a runner crosses the start line, a checkpoint, or the finish line, the camera reads the marker and records who passed, when, and a photo of the moment. It is a practical alternative to chip timing for community races, fun runs, marathons, and trail events: bibs are printed on ordinary paper, nothing has to be collected back after the race, and there is no per-runner chip cost. The app also provides a broadcast output window for spectators and offline photo tagging that matches race photos to runners by their bib markers.
+
 ## Lisensi
 
 MIT. Lihat berkas [LICENSE](LICENSE).
